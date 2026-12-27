@@ -63,6 +63,16 @@ Everything is sent over an encrypted connection (HTTPS).
 The developer receives your email address and whatever you write, and uses them
 only to help you. Please never send your secret access key.
 
+## How long data is kept
+
+- Your AWS access key stays on your phone until you remove it or uninstall the
+  app.
+- Support emails are deleted if you ask. Otherwise, they may be deleted after 12
+  months to save storage space.
+- Your uploaded photos stay in your own S3 bucket until you delete them.
+- Expo keeps update details for as long as its own
+  [privacy policy](https://expo.dev/privacy) allows.
+
 ## Your choices
 
 - **Remove your key** at any time: open Connection, then "Remove access key".
