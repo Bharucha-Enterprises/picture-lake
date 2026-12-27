@@ -26,11 +26,8 @@ storage. This policy says what the app handles and where it goes.
 are kept. The app uses it only to connect to your AWS account, and never sends
 the secret part to anyone.
 
-If you back up your phone or move to a new one:
-
-- **Android:** the key isn't included. You enter it again.
-- **iPhone:** the key can be included in an encrypted backup, or copied when you
-  set up a new iPhone from your old one.
+The key isn't included in phone backups. If you move to a new phone, you enter it
+again.
 
 ## Photo access
 
@@ -70,8 +67,6 @@ only to help you. Please never send your secret access key.
 ## Your choices
 
 - **Remove your key** at any time: open Connection, then "Remove access key".
-  On iPhone, do this before you uninstall, because iPhones can keep the key
-  after an app is removed.
 - **Change photo access** in your phone's settings. Uploading needs full access.
 - **Delete uploaded photos** in your AWS account. The app can't delete them.
 - **Ask for your data to be deleted**, such as support emails, by writing to the
