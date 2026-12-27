@@ -14,19 +14,24 @@ storage. This policy says what the app handles and where it goes.
 
 ## In short
 
-- Your photos, videos and AWS access key are never sent to the developer.
-- Photos and videos go straight from your phone to the S3 bucket you choose.
+- Your AWS access key is stored securely on your phone and never sent to the
+  developer.
+- Your photos and videos go straight from your phone to your own S3 bucket. The
+  developer never receives them.
 - To deliver app updates, a service called Expo receives a random ID for your
   installation and your IP address.
 
 ## What stays on your phone
 
-**Your AWS access key**, kept in the protected place your phone uses for
-passwords. The app uses it to show Amazon that your uploads really come from
-you. The app never sends the secret half of the key to anyone. On Android, the
-key isn't saved in phone backups. On iPhone, it can be saved in an encrypted
-backup you make, or copied across when you set up a new iPhone from your old
-one.
+**Your AWS access key** is kept in your phone's secure storage, where passwords
+are kept. The app uses it only to connect to your AWS account, and never sends
+the secret part to anyone.
+
+If you back up your phone or move to a new one:
+
+- **Android:** the key isn't included. You enter it again.
+- **iPhone:** the key can be included in an encrypted backup, or copied when you
+  set up a new iPhone from your old one.
 
 ## Photo access
 
@@ -43,12 +48,17 @@ any location saved inside them. The names of folders you create and your access
 key ID are sent too. AWS handles all of this under your agreement with them and
 the [AWS Privacy Notice](https://aws.amazon.com/privacy/).
 
-**Expo.** The app checks Expo's update service when it starts. Expo receives and
-stores a random ID for your installation and your IP address, along with the
-versions of the app and the update. If an update fails to start, Expo also
-receives the update's ID and the error message. This is used to deliver updates
-and to count installations and failures. It isn't used for advertising. Expo
-does this on the developer's behalf; see
+**Expo.** Expo is the service that delivers app updates for the developer. Each
+time the app starts, it asks Expo if there's a newer version. When it does, Expo
+receives and stores:
+
+- a random ID for your copy of the app, which doesn't include your name
+- your IP address, which is your phone's address on the internet
+- which version of the app and update you have
+- if an update fails to start, which update it was and the error message
+
+This is used to send you updates and to count how many copies are installed and
+how many updates fail. It isn't used for advertising. You can read more in
 [Expo's explanation](https://expo.dev/privacy-explained).
 
 Everything is sent over an encrypted connection (HTTPS).
