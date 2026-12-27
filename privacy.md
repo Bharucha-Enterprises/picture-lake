@@ -18,8 +18,7 @@ storage. This policy says what the app handles and where it goes.
   developer.
 - Your photos and videos go straight from your phone to your own S3 bucket. The
   developer never receives them.
-- To deliver app updates, a service called Expo receives a random ID for your
-  installation and your IP address.
+- A service called Expo is used to deliver app updates.
 
 ## What stays on your phone
 
