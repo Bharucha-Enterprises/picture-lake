@@ -1,8 +1,8 @@
 ---
-title: PhotoFerry
+title: Picture Lake
 ---
 
-# PhotoFerry
+# Picture Lake
 
 Uploads photos and videos from your phone to your own Amazon S3 bucket.
 

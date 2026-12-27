@@ -5,11 +5,11 @@ permalink: /privacy.html
 
 <!-- Generated from PRIVACY.md in the app repo. Do not edit here. -->
 
-# PhotoFerry Privacy Policy
+# Picture Lake Privacy Policy
 
 _Last updated: 27 December 2026_
 
-PhotoFerry uploads photos and videos from your phone to your own Amazon S3
+Picture Lake uploads photos and videos from your phone to your own Amazon S3
 storage. This policy says what the app handles and where it goes.
 
 ## In short
@@ -70,7 +70,7 @@ only to help you. Please never send your secret access key.
 
 ## Children
 
-PhotoFerry isn't aimed at children.
+Picture Lake isn't aimed at children.
 
 ## Changes
 
