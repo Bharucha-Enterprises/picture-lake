@@ -46,12 +46,11 @@ the [AWS Privacy Notice](https://aws.amazon.com/privacy/).
 
 **Expo.** Expo is the service that delivers app updates for the developer. Each
 time the app starts, it asks Expo if there's a newer version. When it does, Expo
-receives and stores:
+receives and stores technical details, including:
 
 - a random ID for your copy of the app, which doesn't include your name
 - your IP address, which is your phone's address on the internet
 - which version of the app and update you have
-- if an update fails to start, which update it was and the error message
 
 This is used to send you updates and to count how many copies are installed and
 how many updates fail. It isn't used for advertising. You can read more in
