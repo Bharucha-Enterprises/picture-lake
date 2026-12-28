@@ -78,8 +78,10 @@ only to help you. Please never send your secret access key.
 
 - **Ask for your data to be deleted** by emailing
   <bharuchaenterprises@gmail.com> with the subject "Delete my data". We delete
-  your support emails. Update details held by Expo use a random ID, so we usually
-  can't tell which are yours. If we can, we'll ask Expo to delete them.
+  your support emails. Update details held by Expo use a random ID, so we can't
+  tell which are yours. Thus, we will not be able to delete those. Please review
+  the [What is sent, and to whom](#what-is-sent-and-to-whom) section to see what
+  is sent to Expo.
 - **Delete uploaded photos** in your AWS account. The app can't delete them.
 - **Remove your key** at any time: open Connection, then "Remove access key".
 - **Change photo access** in your phone's settings. Uploading needs full access.
