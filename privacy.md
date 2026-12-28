@@ -51,6 +51,7 @@ receives and stores technical details, including:
 - a random ID for your copy of the app, which doesn't include your name
 - your IP address, which is your phone's address on the internet
 - which version of the app and update you have
+- which updates failed to start, and the error message if there was one
 
 This is used to send you updates and to count how many copies are installed and
 how many updates fail. It isn't used for advertising. You can read more in
