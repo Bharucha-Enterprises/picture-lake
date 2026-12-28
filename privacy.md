@@ -7,7 +7,7 @@ permalink: /privacy.html
 
 # Picture Lake Privacy Policy
 
-_Last updated: 27 December 2026_
+_Last updated: 28 December 2026_
 
 Picture Lake uploads photos and videos from your phone to your own Amazon S3
 storage. This policy says what the app handles and where it goes.
@@ -75,11 +75,13 @@ only to help you. Please never send your secret access key.
 
 ## Your choices
 
+- **Ask for your data to be deleted** by emailing
+  <bharuchaenterprises@gmail.com> with the subject "Delete my data". We delete
+  your support emails. Update details held by Expo use a random ID, so we usually
+  can't tell which are yours. If we can, we'll ask Expo to delete them.
+- **Delete uploaded photos** in your AWS account. The app can't delete them.
 - **Remove your key** at any time: open Connection, then "Remove access key".
 - **Change photo access** in your phone's settings. Uploading needs full access.
-- **Delete uploaded photos** in your AWS account. The app can't delete them.
-- **Ask for your data to be deleted**, such as support emails, by writing to the
-  support email below.
 
 ## Children
 
